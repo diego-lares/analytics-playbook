@@ -3,10 +3,12 @@ site_description: Casos prácticos reproducibles de análisis de datos (Excel, P
 site_url: https://diego-lares.github.io/analytics-playbook/
 repo_url: https://github.com/diego-lares/analytics-playbook
 repo_name: diego-lares/analytics-playbook
+copyright: Diego Lares · Economía, Datos y Estrategia
 
 docs_dir: .
 exclude_docs: |
   .github/
+  overrides/
   site/
   mkdocs.yml
   .gitignore
@@ -17,24 +19,20 @@ plugins:
 
 theme:
   name: material
+  custom_dir: overrides
   language: es
+  font: false
   palette:
-    - scheme: default
-      primary: indigo
-      accent: purple
-      toggle:
-        icon: material/brightness-7
-        name: Cambiar a modo oscuro
-    - scheme: slate
-      primary: indigo
-      accent: purple
-      toggle:
-        icon: material/brightness-4
-        name: Cambiar a modo claro
+    scheme: slate
+    primary: custom
+    accent: custom
   features:
     - navigation.instant
     - navigation.sections
     - content.code.copy
+
+extra_css:
+  - assets/stylesheets/obsidian.css
 
 nav:
   - Inicio: README.md
