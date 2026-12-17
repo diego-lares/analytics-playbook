@@ -1,0 +1,17 @@
+ID_Pedido,Fecha,Tienda,Categoria,Producto,Unidades,Precio_Unitario,Descuento_Pct
+ORD-1078,2025-06-01,Tenerife Norte,Electrónica,Auriculares BT,3,49.9,0.0
+ORD-1079,2025-06-02,Tenerife Sur,Oficina,Silla Ergonómica,2,215.0,0.15
+ORD-1080,2025-06-03,Online,Electrónica,Teclado Mecánico,3,79.5,0.1
+ORD-1081,2025-06-04,Tenerife Sur,Electrónica,Ratón Ergonómico,2,34.0,0.0
+ORD-1082,2025-06-05,Las Palmas,Oficina,Soporte Monitor,1,42.0,0.0
+ORD-1083,2025-06-05,Tenerife Sur,Oficina,Soporte Monitor,2,42.0,0.0
+ORD-1084,2025-06-05,Online,Electrónica,Teclado Mecánico,4,79.5,0.0
+ORD-1085,2025-06-12,Las Palmas,Hogar,Lámpara LED Escritorio,2,28.5,0.05
+ORD-1086,2025-06-14,Tenerife Norte,Hogar,Cafetera Espresso,2,119.0,0.0
+ORD-1087,2025-06-18,Las Palmas,Hogar,Lámpara LED Escritorio,4,28.5,0.0
+ORD-1088,2025-06-18,Online,Electrónica,Teclado Mecánico,3,79.5,0.0
+ORD-1089,2025-06-19,Tenerife Norte,Accesorios,"Funda Portátil 15""",3,22.0,0.0
+ORD-1090,2025-06-23,Las Palmas,Hogar,Cafetera Espresso,2,119.0,0.1
+ORD-1091,2025-06-27,Online,Electrónica,Auriculares BT,1,49.9,0.1
+ORD-1092,2025-06-29,Tenerife Norte,Oficina,Silla Ergonómica,3,215.0,0.05
+ORD-1093,2025-06-29,Las Palmas,Oficina,Soporte Monitor,5,42.0,0.0
