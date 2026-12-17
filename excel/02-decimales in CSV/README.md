@@ -23,7 +23,7 @@ Al importar archivos CSV en Excel configurado en español, los decimales con for
 ## Resultado e insight
 Con la escala corregida, la serie temporal (2014–2023) recupera coherencia y muestra cómo la cuota de empleo en filiales extranjeras (%) en España converge progresivamente hacia la media europea (UE-27).
 
-![Cuota de empleo en filiales extranjeras: España vs. UE-27 (2014–2023)](img/resultado.png)
+![Cuota de empleo en filiales extranjeras: España vs. UE-27 (2014–2023)](img/Resultado.png)
 
 ## Fuente de datos
 Extracto adaptado a partir de datos de Eurostat: *Share of employment in foreign-controlled enterprises* (periodo 2014–2023).
