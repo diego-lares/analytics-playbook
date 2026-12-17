@@ -1,3 +1,0 @@
-Carpeta de cierre mensual de ventas 2025.
-No combinar este archivo en Power Query.
-Filtrar por Extension = '.csv' y Nombre que empiece por 'ventas_'.
