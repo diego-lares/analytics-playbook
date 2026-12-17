@@ -1,9 +1,10 @@
 # analytics-playbook
+
 Guía con casos prácticos reproducibles de análisis de datos (Excel, Power BI, SQL y Python) con datasets incluidos.
+
 ## Excel y Power Query
-1. [De formato Wide a Long con Power Query](excel/01-wide_to_long/)
-2. [Corrección de decimales anglosajones en CSV](excel/02-decimales-csv/)
-3. [Consolidación automática de CSV desde carpeta](excel/03-consolidar-carpeta-csv/)
-4. [XLOOKUP vs. Power Query Merge vs. Modelo en Estrella + DAX](excel/04-xlookup-vs-modelo-estrella/)
-## Guías de criterio
-* [Cómo elegir herramienta de datos: SQL vs. Power BI vs. Excel](guias/elegir-herramienta-sql-powerbi-excel/)
+1. [De formato Wide a Long con Power Query](https://github.com/diego-lares/analytics-playbook/tree/main/excel/01-Wide%20to%20long)
+2. [Corrección de decimales anglosajones en CSV](https://github.com/diego-lares/analytics-playbook/tree/main/excel/02-decimales%20in%20CSV)
+3. [Consolidación automática de CSV desde carpeta](https://github.com/diego-lares/analytics-playbook/tree/main/excel/03-dataset%20en%20carpeta)
+4. [XLOOKUP vs. Power Query Merge vs. Modelo en Estrella + DAX](https://github.com/diego-lares/analytics-playbook/tree/main/excel/04-metodo%20de%20join)
+5. [Cómo elegir herramienta de datos: SQL vs. Power BI vs. Excel](https://github.com/diego-lares/analytics-playbook/tree/main/excel/05-Clean%20Sheet%20Excel)
