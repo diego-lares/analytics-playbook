@@ -1,0 +1,32 @@
+# Corrección de decimales anglosajones en CSV con Power Query (Excel)
+
+## Problema
+Al importar archivos CSV en Excel configurado en español, los decimales con formato anglosajón (punto) suelen romperse durante la autodetección de tipos: Excel elimina el punto decimal y multiplica valores por 10 o 100. Además de distorsionar los gráficos con caídas o picos artificiales de hasta el 90 %, el fallo pasa desapercibido en funciones de agregación (sumas o promedios) y arruina el análisis.
+
+- **Antes (España):** `2014 = 122 | 2015 = 1262 | 2017 = 134`
+- **Después (España):** `2014 = 12,2 | 2015 = 12,62 | 2017 = 13,4`
+
+## Archivos
+- `data/`: archivo CSV original con separador decimal de punto.
+- `solucion.xlsx`: libro resuelto con la transformación de Power Query aplicada y el gráfico de la serie corregida.
+- `img/`: captura del resultado final.
+
+## Cómo reproducirlo
+1. Importa el archivo CSV en Power Query (**Datos → Desde el texto/CSV**).
+2. En el panel **Pasos aplicados**, elimina el paso automático **Tipo cambiado** (*Changed Type*) para recuperar el texto original con los puntos decimales.
+3. Haz clic derecho sobre la columna con decimales → **Cambiar tipo → Usando configuración regional** (*Using Locale*).
+4. Selecciona tipo de datos **Número decimal** y configuración regional en inglés (por ejemplo, **Inglés (Estados Unidos)** o **Inglés (Reino Unido)**). Power Query interpretará el punto como separador de origen y lo convertirá a tu formato local con coma.
+5. Carga el resultado en Excel.
+
+> **Nota al abrir `solucion.xlsx`:** Si actualizas la consulta desde tu equipo, edita el paso **Origen** en Power Query para apuntar a la ruta local donde hayas descargado el CSV de la carpeta `data/`.
+
+## Resultado e insight
+Con la escala corregida, la serie temporal (2014–2023) recupera coherencia y muestra cómo la cuota de empleo en filiales extranjeras (%) en España converge progresivamente hacia la media europea (UE-27).
+
+![Cuota de empleo en filiales extranjeras: España vs. UE-27 (2014–2023)](img/resultado.png)
+
+## Fuente de datos
+Extracto adaptado a partir de datos de Eurostat: *Share of employment in foreign-controlled enterprises* (periodo 2014–2023).
+
+---
+https://lnkd.in/p/e6xrXzK6
