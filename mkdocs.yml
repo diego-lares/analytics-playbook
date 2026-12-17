@@ -1,0 +1,48 @@
+site_name: Analytics Playbook
+site_description: Casos prácticos reproducibles de análisis de datos (Excel, Power BI, SQL y Python).
+site_url: https://diego-lares.github.io/analytics-playbook/
+repo_url: https://github.com/diego-lares/analytics-playbook
+repo_name: diego-lares/analytics-playbook
+
+docs_dir: .
+exclude_docs: |
+  .github/
+  site/
+  mkdocs.yml
+  .gitignore
+
+plugins:
+  - search
+  - same-dir
+
+theme:
+  name: material
+  language: es
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: purple
+      toggle:
+        icon: material/brightness-7
+        name: Cambiar a modo oscuro
+    - scheme: slate
+      primary: indigo
+      accent: purple
+      toggle:
+        icon: material/brightness-4
+        name: Cambiar a modo claro
+  features:
+    - navigation.instant
+    - navigation.sections
+    - content.code.copy
+
+nav:
+  - Inicio: README.md
+  - Excel:
+      - 01. Wide a Long (Power Query): excel/01-wide-to-long/README.md
+      - 02. Decimales anglosajones en CSV: excel/02-decimales-in-csv/README.md
+      - 03. Consolidación de CSV desde carpeta: excel/03-dataset-en-carpeta/README.md
+      - 04. XLOOKUP vs. Merge vs. Modelo en Estrella: excel/04-metodo-de-join/README.md
+      - 05. Excel Workflow Cheat Sheet: excel/05-clean-sheet-excel/README.md
+  - Guías:
+      - SQL vs. Power BI vs. Excel: guias/sql-vs-powerbi-vs-excel/README.md
