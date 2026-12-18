@@ -34,6 +34,9 @@ theme:
 extra_css:
   - assets/stylesheets/obsidian.css
 
+markdown_extensions:
+  - pymdownx.magiclink
+
 nav:
   - Inicio: README.md
   - Excel:
