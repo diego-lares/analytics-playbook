@@ -21,4 +21,4 @@ No compiten entre sí, forman un flujo:
 ![Criterio de elección: SQL vs. Power BI vs. Excel](img/post_linkedin_sql_powerbi_excel.gif)
 
 ---
-https://lnkd.in/p/edfzN69F
+[Ver publicación original en LinkedIn](https://lnkd.in/p/edfzN69F)

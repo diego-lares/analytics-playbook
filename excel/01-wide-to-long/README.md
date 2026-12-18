@@ -27,4 +27,4 @@ Con la tabla en formato tabular (*long*) es directo generar un diagrama de caja 
 Extracto adaptado a partir de datos de Eurostat: *Share of employment in foreign-controlled enterprises* (código `egi_em1`, periodo 2014–2023).
 
 ---
-https://lnkd.in/p/ecmg2KAT
+[Ver publicación original en LinkedIn](https://lnkd.in/p/ecmg2KAT)

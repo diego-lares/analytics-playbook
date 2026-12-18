@@ -29,4 +29,4 @@ Con la escala corregida, la serie temporal (2014–2023) recupera coherencia y m
 Extracto adaptado a partir de datos de Eurostat: *Share of employment in foreign-controlled enterprises* (periodo 2014–2023).
 
 ---
-https://lnkd.in/p/e6xrXzK6
+[Ver publicación original en LinkedIn](https://lnkd.in/p/e6xrXzK6)

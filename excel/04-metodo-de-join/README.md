@@ -36,4 +36,4 @@ Gastar por debajo de lo presupuestado no significa comprar bien: **Lanzarote** g
 Dataset sintético de compras hospitalarias (5 tablas relacionales, 2.500 líneas de pedido y 60 materiales).
 
 ---
-https://lnkd.in/p/eXqxaDVi
+[Ver publicación original en LinkedIn](https://lnkd.in/p/eXqxaDVi)

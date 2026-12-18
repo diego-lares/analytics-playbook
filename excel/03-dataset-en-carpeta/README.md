@@ -29,4 +29,4 @@ Con la serie anual consolidada, el gráfico muestra de un vistazo la estacionali
 Dataset sintético de ventas *retail* (2025) generado para simular cierres mensuales con archivos intrusos en carpeta.
 
 ---
-https://lnkd.in/p/e-8rkQTh
+[Ver publicación original en LinkedIn](https://lnkd.in/p/e-8rkQTh)
