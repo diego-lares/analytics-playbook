@@ -18,5 +18,5 @@ Guía visual de una página que resume el flujo completo de análisis de datos e
 
 ## Archivos
 
-- `img/05 · Excel Workflow Cheat Sheet A4.png`: vista previa en alta resolución.
-- `img/05_Excel_Workflow_Cheat_Sheet_A4.pdf`: lámina imprimible en formato A4 lista para consulta rápida.
+- [Descargar vista previa (`05 · Excel Workflow Cheat Sheet A4.png`)](img/05%20%C2%B7%20Excel%20Workflow%20Cheat%20Sheet%20A4.png): imagen en alta resolución.
+- [Descargar lámina imprimible (`05_Excel_Workflow_Cheat_Sheet_A4.pdf`)](img/05_Excel_Workflow_Cheat_Sheet_A4.pdf): PDF en formato A4 listo para consulta rápida.

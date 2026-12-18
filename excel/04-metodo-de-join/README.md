@@ -7,9 +7,14 @@ Cuando un análisis requiere cruzar 5 tablas (2 de hechos y 3 de dimensiones), d
 - **Objetivo:** Comparar tres formas de cruzar datos en Excel según la escala del problema y detectar qué centros pagan por encima del precio pactado.
 
 ## Archivos
-- `data/`: los 5 archivos CSV sintéticos de compras hospitalarias.
-- `solucion.xlsx`: libro resuelto con las consultas parametrizadas (`Ruta_Carpeta`), el modelo relacional y las medidas DAX.
-- `img/`: capturas de los tres métodos y del análisis final.
+- **Datos originales (5 CSV):** [Descargar todos en `datos_compras_hospitalarias.zip`](datos_compras_hospitalarias.zip), o por separado:
+  - [`Fact_Pedidos_Compras.csv`](data/Fact_Pedidos_Compras.csv)
+  - [`Fact_Presupuesto_Mensual.csv`](data/Fact_Presupuesto_Mensual.csv)
+  - [`Dim_Materiales.csv`](data/Dim_Materiales.csv)
+  - [`Dim_Centros.csv`](data/Dim_Centros.csv)
+  - [`Dim_Proveedores.csv`](data/Dim_Proveedores.csv)
+- **Solución:** [Descargar `solucion.xlsx`](solucion.xlsx) (libro resuelto con las consultas parametrizadas `Ruta_Carpeta`, el modelo relacional y las medidas DAX).
+- **Capturas:** carpeta `img/` con las capturas de los tres métodos y del análisis final.
 
 ## Cómo reproducirlo
 1. **Método 1 — `XLOOKUP` (`BUSCARX`):** Cruza `Fact_Pedidos_Compras` con `Dim_Materiales` por `material_id` para traer `precio_unico_grupo` y calcular la desviación unitaria (`facturado - pactado`). Útil para una comprobación puntual, pero exige controlar los valores sin tarifa vigente para evitar ceros falsos.

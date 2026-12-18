@@ -7,9 +7,9 @@ Al importar archivos CSV en Excel configurado en español, los decimales con for
 - **Después (España):** `2014 = 12,2 | 2015 = 12,62 | 2017 = 13,4`
 
 ## Archivos
-- `data/`: archivo CSV original con separador decimal de punto.
-- `solucion.xlsx`: libro resuelto con la transformación de Power Query aplicada y el gráfico de la serie corregida.
-- `img/`: captura del resultado final.
+- **Datos originales (CSV):** [Descargar `egi_em1$defaultview_linear_2_0.csv`](data/egi_em1$defaultview_linear_2_0.csv) (archivo CSV original con separador decimal de punto).
+- **Solución:** [Descargar `resultados.xlsx`](resultados.xlsx) (libro resuelto con la transformación de Power Query aplicada y el gráfico de la serie corregida).
+- **Capturas:** carpeta `img/` con la captura del resultado final.
 
 ## Cómo reproducirlo
 1. Importa el archivo CSV en Power Query (**Datos → Desde el texto/CSV**).
@@ -18,7 +18,7 @@ Al importar archivos CSV en Excel configurado en español, los decimales con for
 4. Selecciona tipo de datos **Número decimal** y configuración regional en inglés (por ejemplo, **Inglés (Estados Unidos)** o **Inglés (Reino Unido)**). Power Query interpretará el punto como separador de origen y lo convertirá a tu formato local con coma.
 5. Carga el resultado en Excel.
 
-> **Nota al abrir `solucion.xlsx`:** Si actualizas la consulta desde tu equipo, edita el paso **Origen** en Power Query para apuntar a la ruta local donde hayas descargado el CSV de la carpeta `data/`.
+> **Nota al abrir `resultados.xlsx`:** Si actualizas la consulta desde tu equipo, edita el paso **Origen** en Power Query para apuntar a la ruta local donde hayas descargado el CSV de la carpeta `data/`.
 
 ## Resultado e insight
 Con la escala corregida, la serie temporal (2014–2023) recupera coherencia y muestra cómo la cuota de empleo en filiales extranjeras (%) en España converge progresivamente hacia la media europea (UE-27).

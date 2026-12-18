@@ -7,9 +7,9 @@ Las tablas descargadas de organismos públicos suelen llegar en formato *wide* (
 - **Después (long):** `País | Año | Cuota de empleo (%)`
 
 ## Archivos
-- `data/`: archivo original de Eurostat en formato *wide*.
-- `solucion.xlsx`: libro resuelto con las pestañas `Datos_Wide` y `Resultados` (consulta de Power Query y gráfico).
-- `img/`: captura del resultado final.
+- **Datos originales:** [Descargar `egi_em1$defaultview_spreadsheet.xlsx`](data/egi_em1$defaultview_spreadsheet.xlsx) (archivo original de Eurostat en formato *wide*).
+- **Solución:** [Descargar `solucion.xlsx`](solucion.xlsx) (libro resuelto con las pestañas `Datos_Wide` y `Resultados`, consulta de Power Query y gráfico).
+- **Capturas:** carpeta `img/` con la captura del resultado final.
 
 ## Cómo reproducirlo
 1. Convierte el rango de datos originales en tabla (`Ctrl + T`) y cárgalo en Power Query (**Datos → Desde una tabla o rango**).

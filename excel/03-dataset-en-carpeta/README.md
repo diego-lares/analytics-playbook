@@ -7,9 +7,9 @@ Consolidar 12 cierres mensuales a mano consume tiempo y, ante cualquier descuadr
 - **Después:** `1 tabla anual consolidada en Excel con trazabilidad (206 pedidos | 543.688 €)`
 
 ## Archivos
-- `data/`: 12 archivos CSV mensuales de ventas y 3 archivos intrusos de prueba.
-- `solucion.xlsx`: libro resuelto con la consulta parametrizada (`Ruta_Carpeta`) y el gráfico de estacionalidad.
-- `img/`: captura del resultado final.
+- **Datos originales (carpeta completa):** [Descargar `ventas_2025.zip`](data/ventas_2025.zip) (los 12 archivos CSV mensuales de ventas y 3 archivos intrusos de prueba; [ver archivos sueltos en GitHub](https://github.com/diego-lares/analytics-playbook/tree/main/excel/03-dataset-en-carpeta/data/ventas_2025)).
+- **Solución:** [Descargar `solucion.xlsx`](solucion.xlsx) (libro resuelto con la consulta parametrizada `Ruta_Carpeta` y el gráfico de estacionalidad).
+- **Capturas:** carpeta `img/` con la captura del resultado final.
 
 ## Cómo reproducirlo
 1. Ve a **Datos → Obtener datos → De un archivo → De una carpeta** (*From Folder*), selecciona la carpeta `data/` y pulsa **Transformar datos**.
