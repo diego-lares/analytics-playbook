@@ -1,0 +1,762 @@
+/* ==========================================================================
+   Diego Lares — Sistema Visual Oficial V2.0 Dual (Mono-Acento) para MkDocs
+   Editorial-Tech Dual: Obsidiana Violácea (Dark) ↔ Velo Amatista (Light)
+   Triada Tipográfica: Inter + Newsreader (Bold 700 + Italic 500) + JetBrains Mono
+   Acabado: Liquid Glass ultra-sutil (cero halos decorativos, máxima atención al dato)
+   ========================================================================== */
+
+/* ---------- 1. Tokens Oficiales V2: Modo Claro (Velo Amatista) ---------- */
+:root,
+[data-md-color-scheme="default"] {
+  /* Superficies y profundidad sobria */
+  --bg-canvas:               #FFFFFF;
+  --bg-bento:                #F7F5FC;
+  --bg-well:                 #FFFFFF;
+  --border-subtle:           #E5E0F5;
+  --bento-sheen:             rgba(255, 255, 255, 0.90);
+  --bento-shadow:            0 8px 24px rgba(91, 33, 182, 0.05);
+  --chart-grid:              #E8E3F5;
+
+  /* Jerarquía de texto */
+  --text-primary:            #0F1117;
+  --text-secondary:          #4B5563;
+  --text-muted:              #64748B;
+
+  /* Identidad 100 % Mono-Acento (Claro) */
+  --brand-accent:            #5B21B6;
+  --brand-on-accent:         #FFFFFF;
+  --brand-pill-bg:           #F3E8FF;
+  --brand-pill-border:       rgba(91, 33, 182, 0.22);
+  --brand-tint-hover:        rgba(91, 33, 182, 0.06);
+  --brand-tint-focus:        rgba(91, 33, 182, 0.14);
+
+  /* Semántica Analítica (4 estados · WCAG AA verificado) */
+  --semantic-positive:        #059669;
+  --semantic-positive-text:   #047857;
+  --semantic-positive-bg:     #ECFDF5;
+  --semantic-positive-border: rgba(5, 150, 105, 0.28);
+
+  --semantic-negative:        #DC2626;
+  --semantic-negative-text:   #B91C1C;
+  --semantic-negative-bg:     #FEF2F2;
+  --semantic-negative-border: rgba(220, 38, 38, 0.25);
+
+  --semantic-warning:         #D97706;
+  --semantic-warning-text:    #B45309;
+  --semantic-warning-bg:      #FFFBEB;
+  --semantic-warning-border:  rgba(217, 119, 6, 0.30);
+
+  --semantic-neutral:         #475569;
+  --semantic-neutral-line:    #94A3B8;
+  --semantic-neutral-bg:      #F1F5F9;
+  --semantic-neutral-border:  rgba(100, 116, 139, 0.24);
+
+  /* Geometría y Tipografía Oficial V2 */
+  --radius-bento: 20px;
+  --radius-well:  14px;
+  --radius-frame: 12px;
+  --radius-pill:  9999px;
+
+  --font-sans:  'Inter', 'Segoe UI Variable Display', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'Newsreader', 'Sitka Banner', 'New York', Georgia, serif;
+  --font-mono:  'JetBrains Mono', 'Cascadia Mono', 'SF Mono', Consolas, monospace;
+
+  /* Mapeo nativo a variables de MkDocs Material (Claro) */
+  --md-text-font:                    "Inter";
+  --md-code-font:                    "JetBrains Mono";
+  --md-default-bg-color:             var(--bg-canvas);
+  --md-default-bg-color--light:      var(--bg-bento);
+  --md-default-bg-color--lighter:    var(--brand-pill-bg);
+  --md-default-bg-color--lightest:   var(--border-subtle);
+  --md-default-fg-color:             var(--text-primary);
+  --md-default-fg-color--light:      var(--text-secondary);
+  --md-default-fg-color--lighter:    var(--text-muted);
+  --md-default-fg-color--lightest:   var(--border-subtle);
+
+  --md-primary-fg-color:             var(--bg-canvas);
+  --md-primary-fg-color--light:      var(--bg-bento);
+  --md-primary-fg-color--dark:       var(--bg-bento);
+  --md-primary-bg-color:             var(--text-primary);
+  --md-primary-bg-color--light:      var(--text-secondary);
+
+  --md-accent-fg-color:              var(--brand-accent);
+  --md-accent-fg-color--transparent: var(--brand-tint-focus);
+  --md-accent-bg-color:              var(--brand-on-accent);
+
+  --md-typeset-color:                var(--text-secondary);
+  --md-typeset-a-color:              var(--brand-accent);
+  --md-typeset-table-color:          var(--chart-grid);
+  --md-typeset-table-color--light:   var(--bg-bento);
+
+  --md-code-bg-color:                var(--bg-bento);
+  --md-code-fg-color:                var(--text-primary);
+  --md-code-hl-color:                var(--brand-tint-focus);
+
+  --md-footer-bg-color:              var(--bg-canvas);
+  --md-footer-bg-color--dark:        var(--bg-canvas);
+  --md-footer-fg-color:              var(--text-secondary);
+  --md-footer-fg-color--light:       var(--text-muted);
+  --md-footer-fg-color--lighter:     var(--text-muted);
+
+  --header-bg: rgba(255, 255, 255, 0.92);
+}
+
+/* ---------- 2. Tokens Oficiales V2: Modo Oscuro (Obsidiana Violácea) ---------- */
+[data-md-color-scheme="slate"] {
+  /* Superficies y profundidad sobria (Negro OLED puro, cero halos) */
+  --bg-canvas:               #000000;
+  --bg-bento:                #140F20;
+  --bg-well:                 #0B0814;
+  --border-subtle:           #2D2246;
+  --bento-sheen:             rgba(167, 139, 250, 0.14);
+  --bento-shadow:            0 12px 30px rgba(0, 0, 0, 0.60);
+  --chart-grid:              #231C38;
+
+  /* Jerarquía de texto */
+  --text-primary:            #F5F5F7;
+  --text-secondary:          #94A3B8;
+  --text-muted:              #64748B;
+
+  /* Identidad 100 % Mono-Acento (Oscuro) */
+  --brand-accent:            #A78BFA;
+  --brand-on-accent:         #000000;
+  --brand-pill-bg:           #1E1633;
+  --brand-pill-border:       rgba(167, 139, 250, 0.28);
+  --brand-tint-hover:        rgba(167, 139, 250, 0.08);
+  --brand-tint-focus:        rgba(167, 139, 250, 0.18);
+
+  /* Semántica Analítica (4 estados · WCAG AA+/AAA) */
+  --semantic-positive:        #10B981;
+  --semantic-positive-text:   #10B981;
+  --semantic-positive-bg:     #0A241C;
+  --semantic-positive-border: rgba(16, 185, 129, 0.28);
+
+  --semantic-negative:        #F87171;
+  --semantic-negative-text:   #F87171;
+  --semantic-negative-bg:     #2A1215;
+  --semantic-negative-border: rgba(248, 113, 113, 0.28);
+
+  --semantic-warning:         #FBBF24;
+  --semantic-warning-text:    #FBBF24;
+  --semantic-warning-bg:      #281D0A;
+  --semantic-warning-border:  rgba(251, 191, 36, 0.28);
+
+  --semantic-neutral:         #94A3B8;
+  --semantic-neutral-line:    #64748B;
+  --semantic-neutral-bg:      #1B1D2B;
+  --semantic-neutral-border:  rgba(148, 163, 184, 0.24);
+
+  /* Mapeo nativo a variables de MkDocs Material (Oscuro) */
+  --md-default-bg-color:             var(--bg-canvas);
+  --md-default-bg-color--light:      var(--bg-bento);
+  --md-default-bg-color--lighter:    var(--brand-pill-bg);
+  --md-default-bg-color--lightest:   var(--border-subtle);
+  --md-default-fg-color:             var(--text-primary);
+  --md-default-fg-color--light:      var(--text-secondary);
+  --md-default-fg-color--lighter:    var(--text-muted);
+  --md-default-fg-color--lightest:   var(--border-subtle);
+
+  --md-primary-fg-color:             var(--bg-canvas);
+  --md-primary-fg-color--light:      var(--bg-bento);
+  --md-primary-fg-color--dark:       var(--bg-bento);
+  --md-primary-bg-color:             var(--text-primary);
+  --md-primary-bg-color--light:      var(--text-secondary);
+
+  --md-accent-fg-color:              var(--brand-accent);
+  --md-accent-fg-color--transparent: var(--brand-tint-focus);
+  --md-accent-bg-color:              var(--brand-on-accent);
+
+  --md-typeset-color:                var(--text-secondary);
+  --md-typeset-a-color:              var(--brand-accent);
+  --md-typeset-table-color:          var(--chart-grid);
+  --md-typeset-table-color--light:   var(--bg-bento);
+
+  --md-code-bg-color:                var(--bg-well);
+  --md-code-fg-color:                var(--text-primary);
+  --md-code-hl-color:                var(--brand-tint-focus);
+
+  --md-footer-bg-color:              var(--bg-canvas);
+  --md-footer-bg-color--dark:        var(--bg-canvas);
+  --md-footer-fg-color:              var(--text-secondary);
+  --md-footer-fg-color--light:       var(--text-muted);
+  --md-footer-fg-color--lighter:     var(--text-muted);
+
+  --header-bg: rgba(0, 0, 0, 0.88);
+}
+
+/* ---------- 3. Lienzo Base Limpio (Cero ruido decorativo) ---------- */
+html,
+body,
+.md-container {
+  background-color: var(--bg-canvas);
+  background-image: none;
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ---------- 4. Cabecera Sobria + Buscador + Toggle Dual ---------- */
+.md-header {
+  background-color: var(--header-bg);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border-subtle);
+  box-shadow: none;
+  color: var(--text-primary);
+}
+
+.md-header__title {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+.md-header__button {
+  color: var(--text-secondary);
+}
+
+.md-header__button:hover {
+  color: var(--brand-accent);
+  opacity: 1;
+}
+
+.md-header__button.md-logo {
+  color: var(--brand-accent);
+}
+
+.md-search__form {
+  background-color: var(--bg-bento);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.md-search__form:hover,
+[data-md-toggle="search"]:checked ~ .md-header .md-search__form {
+  background-color: var(--bg-bento);
+  border-color: var(--brand-accent);
+  box-shadow: 0 0 0 3px var(--brand-tint-focus);
+}
+
+.md-search__icon,
+.md-search__input {
+  color: var(--text-primary);
+}
+
+.md-search__input::placeholder {
+  color: var(--text-muted);
+}
+
+.md-search__output {
+  background-color: var(--bg-bento);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-well);
+  box-shadow: var(--bento-shadow);
+}
+
+.md-search-result__meta {
+  background-color: var(--bg-well);
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+}
+
+.md-source {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--text-secondary);
+}
+
+.md-source:hover {
+  color: var(--brand-accent);
+  opacity: 1;
+}
+
+/* ---------- 5. Navegación Lateral y TOC (100 % Mono-Acento) ---------- */
+.md-sidebar--primary .md-nav__title,
+.md-sidebar--secondary .md-nav__title {
+  background: transparent;
+  box-shadow: none;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.md-nav--primary .md-nav__item--section > .md-nav__link {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-top: 1.1rem;
+}
+
+.md-nav__link {
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  color: var(--text-secondary);
+  border-radius: 10px;
+  padding: 0.36rem 0.65rem;
+  transition: color 0.16s ease, background-color 0.16s ease;
+}
+
+.md-nav__link:hover {
+  color: var(--text-primary);
+  background-color: var(--brand-tint-hover);
+}
+
+.md-nav__link--active,
+.md-nav__item .md-nav__link--active {
+  color: var(--brand-accent);
+  font-weight: 600;
+  background-color: var(--brand-pill-bg);
+  border: 1px solid var(--brand-pill-border);
+}
+
+.md-sidebar--secondary .md-nav__link--active {
+  background: transparent;
+  border: none;
+  color: var(--brand-accent);
+}
+
+/* ---------- 6. Tipografía Global de Contenido (Cero Serif en Datos) ---------- */
+.md-typeset {
+  font-family: var(--font-sans);
+  color: var(--text-secondary);
+  line-height: 1.56;
+}
+
+.md-typeset h1 {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  letter-spacing: -0.028em;
+  line-height: 1.14;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums lining-nums;
+  margin-bottom: 1.1rem;
+}
+
+.md-typeset h2 {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  letter-spacing: -0.022em;
+  line-height: 1.22;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 0.45rem;
+  margin-top: 2.1rem;
+}
+
+.md-typeset h3,
+.md-typeset h4 {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: var(--text-primary);
+}
+
+.md-typeset strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.md-typeset a {
+  color: var(--brand-accent);
+  text-decoration: none;
+  text-underline-offset: 3px;
+  transition: opacity 0.15s ease;
+}
+
+.md-typeset a:hover {
+  color: var(--brand-accent);
+  text-decoration: underline;
+}
+
+.md-typeset hr {
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+/* Código inline y bloques de código en superficie Well */
+.md-typeset code {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  background-color: var(--bg-bento);
+  border: 1px solid var(--border-subtle);
+  border-radius: 7px;
+  color: var(--brand-accent);
+  padding: 0.12em 0.4em;
+  font-size: 0.84em;
+}
+
+.md-typeset pre > code {
+  background-color: var(--bg-well);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-well);
+  color: var(--text-primary);
+  padding: 1rem 1.2rem;
+}
+
+/* Notas / Blockquotes en Bento sobrio */
+.md-typeset blockquote {
+  background-color: var(--bg-bento);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--brand-accent);
+  border-radius: var(--radius-well);
+  padding: 0.9rem 1.2rem;
+  color: var(--text-secondary);
+  box-shadow: inset 0 1px 0 var(--bento-sheen);
+}
+
+/* Tablas Analíticas V2 (Tabular · Gridlines Horizontales Sutiles) */
+.md-typeset table:not([class]) {
+  background-color: var(--bg-bento);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-well);
+  overflow: hidden;
+  box-shadow: inset 0 1px 0 var(--bento-sheen), var(--bento-shadow);
+  font-variant-numeric: tabular-nums;
+}
+
+.md-typeset table:not([class]) th {
+  background-color: var(--bg-well);
+  color: var(--brand-accent);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 0.85rem 1rem;
+}
+
+.md-typeset table:not([class]) td {
+  border-top: 1px solid var(--chart-grid);
+  color: var(--text-secondary);
+  padding: 0.85rem 1rem;
+  vertical-align: top;
+}
+
+.md-typeset table:not([class]) tr:hover td {
+  background-color: var(--brand-tint-hover);
+}
+
+/* Regla de Integridad de Capturas: solo marco redondeado 12px + borde 1px */
+.md-typeset img {
+  display: block;
+  margin: 1.5rem auto;
+  border-radius: var(--radius-frame);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--bento-shadow);
+  max-width: 100%;
+  height: auto;
+}
+
+/* ==========================================================================
+   7. PORTADA EDITORIAL-TECH V2 + BENTO LIQUID GLASS ULTRA-SUTIL
+   ========================================================================== */
+
+/* Ocultar cabecera/intro redundante del README raíz en la web (se mantiene en GitHub) */
+.dl-home-body > h1,
+.dl-home-body > h1 + p,
+.dl-home-body > h1 + p + p,
+.dl-home-body > hr:first-of-type {
+  display: none;
+}
+
+/* Hero Bento V2 — Cero halos decorativos, solo contraste puro + micro-luz inset 1px */
+.dl-hero {
+  background-color: var(--bg-bento);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-bento);
+  padding: 2.15rem 2.25rem 1.95rem;
+  margin-bottom: 2.25rem;
+  box-shadow: inset 0 1px 0 var(--bento-sheen), var(--bento-shadow);
+}
+
+.dl-hero-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.dl-hero-tag {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+/* Titular Hero: Inter Bold + 1 concepto ancla en Newsreader Italic Mono-Acento */
+.md-typeset .dl-hero-title {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: clamp(1.65rem, 3.1vw, 2.28rem);
+  letter-spacing: -0.025em;
+  line-height: 1.18;
+  color: var(--text-primary);
+  margin: 0 0 1rem;
+}
+
+.dl-editorial-em {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 1.08em;
+  letter-spacing: -0.005em;
+  color: var(--brand-accent);
+}
+
+.md-typeset .dl-hero-lead {
+  max-width: 64ch;
+  font-size: 0.88rem;
+  line-height: 1.56;
+  color: var(--text-secondary);
+  margin: 0 0 1.45rem;
+}
+
+.dl-hero-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.dl-hero-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.dl-pill {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  font-variant-numeric: tabular-nums;
+  border-radius: var(--radius-pill);
+  padding: 0.28rem 0.72rem;
+  line-height: 1.2;
+}
+
+.dl-pill--brand {
+  color: var(--brand-accent);
+  background-color: var(--brand-pill-bg);
+  border: 1px solid var(--brand-pill-border);
+}
+
+.dl-pill--positive {
+  color: var(--semantic-positive-text);
+  background-color: var(--semantic-positive-bg);
+  border: 1px solid var(--semantic-positive-border);
+}
+
+.dl-pill--neutral {
+  color: var(--semantic-neutral);
+  background-color: var(--semantic-neutral-bg);
+  border: 1px solid var(--semantic-neutral-border);
+}
+
+.dl-hero-sign {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+/* Firma oficial Diego Lares: Newsreader Bold 700 nativo (2º uso permitido de Serif) */
+.dl-signature {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.02rem;
+  letter-spacing: -0.015em;
+  color: var(--text-primary);
+}
+
+.dl-hero-sign-meta {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: var(--text-muted);
+}
+
+/* Títulos de sección en portada (Excel / Guías) */
+.dl-home-body > h2 {
+  font-family: var(--font-sans);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.022em;
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 0.5rem;
+  margin-top: 2rem;
+  margin-bottom: 1.15rem;
+}
+
+/* Grid Bento automático para listas <ol> (Excel) y <ul> (Guías) en portada */
+.md-typeset .dl-home-body > ol,
+.md-typeset .dl-home-body > ul {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  list-style: none !important;
+  margin: 0 0 2.1rem !important;
+  padding: 0 !important;
+  counter-reset: bento;
+}
+
+.md-typeset .dl-home-body > ol > li,
+.md-typeset .dl-home-body > ul > li {
+  position: relative;
+  counter-increment: bento;
+  background-color: var(--bg-bento);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-bento);
+  padding: 1.3rem 1.4rem 1.4rem !important;
+  margin: 0 !important;
+  color: var(--text-secondary);
+  font-size: 0.81rem;
+  line-height: 1.54;
+  box-shadow: inset 0 1px 0 var(--bento-sheen), var(--bento-shadow);
+  transition: transform 0.16s ease, border-color 0.16s ease;
+}
+
+/* 5 ítems Excel = 1 tarjeta panorámica + 2x2 simétrico; Guía única panorámica */
+.md-typeset .dl-home-body > ol > li:first-child,
+.md-typeset .dl-home-body > ul > li:only-child {
+  grid-column: 1 / -1;
+}
+
+/* Pastilla numerada 01..05 (Excel) y GUÍA (Guías) en Mono-Acento */
+.md-typeset .dl-home-body > ol > li::before {
+  content: counter(bento, decimal-leading-zero);
+  display: table;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  font-variant-numeric: tabular-nums;
+  color: var(--brand-accent);
+  background-color: var(--brand-pill-bg);
+  border: 1px solid var(--brand-pill-border);
+  border-radius: var(--radius-pill);
+  padding: 0.18rem 0.62rem;
+  margin-bottom: 0.8rem;
+}
+
+.md-typeset .dl-home-body > ul > li::before {
+  content: "GUÍA • CRITERIO";
+  display: table;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--brand-accent);
+  background-color: var(--brand-pill-bg);
+  border: 1px solid var(--brand-pill-border);
+  border-radius: var(--radius-pill);
+  padding: 0.18rem 0.68rem;
+  margin-bottom: 0.8rem;
+}
+
+/* Enlace protagonista dentro de cada tarjeta Bento (toda la tarjeta clicable) */
+.md-typeset .dl-home-body > ol > li > a,
+.md-typeset .dl-home-body > ul > li > a {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 0.94rem;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.md-typeset .dl-home-body > ol > li > a::after,
+.md-typeset .dl-home-body > ul > li > a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.md-typeset .dl-home-body > ol > li:hover,
+.md-typeset .dl-home-body > ul > li:hover {
+  transform: translateY(-2px);
+  border-color: var(--brand-accent);
+}
+
+.md-typeset .dl-home-body > ol > li:hover > a,
+.md-typeset .dl-home-body > ul > li:hover > a {
+  color: var(--brand-accent);
+  text-decoration: none;
+}
+
+/* ---------- 8. Footer Dual Limpio ---------- */
+.md-footer {
+  background-color: var(--bg-canvas);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.md-footer-meta {
+  background-color: var(--bg-canvas);
+}
+
+.md-copyright {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--text-muted);
+}
+
+.md-footer__link {
+  background-color: var(--bg-bento);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-well);
+  padding: 0.7rem 1rem;
+  margin: 0.6rem 0.3rem;
+  box-shadow: inset 0 1px 0 var(--bento-sheen);
+  transition: border-color 0.16s ease, transform 0.16s ease;
+}
+
+.md-footer__link:hover {
+  border-color: var(--brand-accent);
+  transform: translateY(-2px);
+  opacity: 1;
+}
+
+.md-footer__direction {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.md-footer__title {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* ---------- 9. Responsive Móvil ---------- */
+@media (max-width: 720px) {
+  .dl-hero {
+    padding: 1.55rem 1.35rem;
+    border-radius: 18px;
+  }
+
+  .md-typeset .dl-home-body > ol,
+  .md-typeset .dl-home-body > ul {
+    grid-template-columns: 1fr;
+  }
+}

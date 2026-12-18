@@ -1,0 +1,14 @@
+ID_Pedido,Fecha,Tienda,Categoria,Producto,Unidades,Precio_Unitario,Descuento_Pct
+ORD-1035,2025-03-03,Tenerife Sur,Electrónica,Ratón Ergonómico,4,34.0,0.1
+ORD-1036,2025-03-03,Online,Hogar,Cafetera Espresso,5,119.0,0.1
+ORD-1037,2025-03-03,Tenerife Sur,Hogar,Lámpara LED Escritorio,5,28.5,0.15
+ORD-1038,2025-03-05,Las Palmas,Hogar,Cafetera Espresso,4,119.0,0.15
+ORD-1039,2025-03-16,Tenerife Norte,Accesorios,Hub USB-C,5,29.95,0.05
+ORD-1040,2025-03-18,Las Palmas,Hogar,Lámpara LED Escritorio,2,28.5,0.0
+ORD-1041,2025-03-19,Tenerife Sur,Electrónica,Auriculares BT,5,49.9,0.1
+ORD-1042,2025-03-24,Tenerife Norte,Hogar,Lámpara LED Escritorio,1,28.5,0.0
+ORD-1043,2025-03-25,Las Palmas,Hogar,Lámpara LED Escritorio,1,28.5,0.0
+ORD-1044,2025-03-25,Las Palmas,Electrónica,Teclado Mecánico,5,79.5,0.0
+ORD-1045,2025-03-27,Tenerife Sur,Accesorios,Hub USB-C,2,29.95,0.1
+ORD-1046,2025-03-29,Online,Accesorios,Hub USB-C,2,29.95,0.05
+ORD-1047,2025-03-31,Online,Hogar,Lámpara LED Escritorio,1,28.5,0.0

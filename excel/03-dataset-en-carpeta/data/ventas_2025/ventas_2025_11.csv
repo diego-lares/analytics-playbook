@@ -1,0 +1,19 @@
+ID_Pedido,Fecha,Tienda,Categoria,Producto,Unidades,Precio_Unitario,Descuento_Pct
+ORD-1165,2025-11-01,Tenerife Norte,Electrónica,Auriculares BT,3,49.9,0.05
+ORD-1166,2025-11-04,Tenerife Norte,Electrónica,Teclado Mecánico,4,79.5,0.05
+ORD-1167,2025-11-05,Las Palmas,Electrónica,Auriculares BT,2,49.9,0.0
+ORD-1168,2025-11-06,Online,Electrónica,Teclado Mecánico,2,79.5,0.0
+ORD-1169,2025-11-10,Online,Hogar,Lámpara LED Escritorio,5,28.5,0.05
+ORD-1170,2025-11-10,Online,Accesorios,Hub USB-C,3,29.95,0.1
+ORD-1171,2025-11-11,Tenerife Norte,Hogar,Cafetera Espresso,5,119.0,0.1
+ORD-1172,2025-11-15,Tenerife Sur,Electrónica,Teclado Mecánico,2,79.5,0.15
+ORD-1173,2025-11-16,Tenerife Sur,Hogar,Cafetera Espresso,1,119.0,0.0
+ORD-1174,2025-11-16,Tenerife Sur,Electrónica,Ratón Ergonómico,5,34.0,0.0
+ORD-1175,2025-11-16,Online,Electrónica,Auriculares BT,4,49.9,0.05
+ORD-1176,2025-11-18,Las Palmas,Hogar,Cafetera Espresso,1,119.0,0.0
+ORD-1177,2025-11-19,Tenerife Sur,Hogar,Cafetera Espresso,4,119.0,0.0
+ORD-1178,2025-11-21,Tenerife Sur,Hogar,Cafetera Espresso,5,119.0,0.15
+ORD-1179,2025-11-23,Tenerife Sur,Oficina,Soporte Monitor,1,42.0,0.1
+ORD-1180,2025-11-25,Tenerife Norte,Electrónica,Ratón Ergonómico,3,34.0,0.0
+ORD-1181,2025-11-28,Las Palmas,Electrónica,Auriculares BT,2,49.9,0.0
+ORD-1182,2025-11-28,Las Palmas,Accesorios,Hub USB-C,1,29.95,0.05

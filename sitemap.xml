@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+         <loc>https://diego-lares.github.io/analytics-playbook/</loc>
+         <lastmod>2026-12-18</lastmod>
+    </url>
+    <url>
+         <loc>https://diego-lares.github.io/analytics-playbook/excel/01-wide-to-long/</loc>
+         <lastmod>2026-12-18</lastmod>
+    </url>
+    <url>
+         <loc>https://diego-lares.github.io/analytics-playbook/excel/02-decimales-in-csv/</loc>
+         <lastmod>2026-12-18</lastmod>
+    </url>
+    <url>
+         <loc>https://diego-lares.github.io/analytics-playbook/excel/03-dataset-en-carpeta/</loc>
+         <lastmod>2026-12-18</lastmod>
+    </url>
+    <url>
+         <loc>https://diego-lares.github.io/analytics-playbook/excel/04-metodo-de-join/</loc>
+         <lastmod>2026-12-18</lastmod>
+    </url>
+    <url>
+         <loc>https://diego-lares.github.io/analytics-playbook/excel/05-clean-sheet-excel/</loc>
+         <lastmod>2026-12-18</lastmod>
+    </url>
+    <url>
+         <loc>https://diego-lares.github.io/analytics-playbook/guias/sql-vs-powerbi-vs-excel/</loc>
+         <lastmod>2026-12-18</lastmod>
+    </url>
+</urlset>
