@@ -2,7 +2,9 @@
 
 Guía visual de una página que resume el flujo completo de análisis de datos en Excel: desde la ingesta reproducible hasta el resumen dinámico y la visualización conectada.
 
-## Descarga
+## Vista previa y descarga
+
+![Excel Workflow Cheat Sheet: flujo de análisis de datos](img/05%20%C2%B7%20Excel%20Workflow%20Cheat%20Sheet%20A4.png)
 
 - [Descargar Excel Workflow Cheat Sheet (PDF A4)](img/05_Excel_Workflow_Cheat_Sheet_A4.pdf)
 
@@ -16,4 +18,5 @@ Guía visual de una página que resume el flujo completo de análisis de datos e
 
 ## Archivos
 
+- `img/05 · Excel Workflow Cheat Sheet A4.png`: vista previa en alta resolución.
 - `img/05_Excel_Workflow_Cheat_Sheet_A4.pdf`: lámina imprimible en formato A4 lista para consulta rápida.
