@@ -1,11 +1,6 @@
 {% extends "base.html" %}
 {% from "partials/cta_icon.html" import cta_arrow_icon %}
 
-{% block extrahead %}
-  {{ super() }}
-  <meta name="theme-color" content="#000000" id="dl-theme-color">
-{% endblock %}
-
 {% block fonts %}
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -84,24 +79,6 @@
       var DOWN_SVG = '<svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" width="11" height="11" class="dl-file-svg"><path d="M6 1.5v7.5m0 0L2.75 5.75M6 9l3.25-3.25" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg>';
       var DIAG_SVG = '<svg viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="9" height="9" class="dl-file-svg"><path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"/></svg>';
       var RIGHT_SVG = '<svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" width="11" height="11" class="dl-bento-svg"><path d="M2 6h8m0 0L6.75 2.75M10 6L6.75 9.25" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-
-      /* 0. Sincronizar barra superior del navegador (#FFFFFF claro / #000000 oscuro) */
-      function syncBrowserChrome() {
-        var scheme = document.body.getAttribute('data-md-color-scheme') || 'slate';
-        var color = scheme === 'default' ? '#FFFFFF' : '#000000';
-        var meta = document.getElementById('dl-theme-color') || document.querySelector('meta[name="theme-color"]');
-        if (meta && meta.getAttribute('content') !== color) {
-          meta.setAttribute('content', color);
-        }
-        document.documentElement.style.backgroundColor = color;
-      }
-
-      if (window.MutationObserver) {
-        new MutationObserver(syncBrowserChrome).observe(document.body, {
-          attributes: true,
-          attributeFilter: ['data-md-color-scheme']
-        });
-      }
 
       /* 1. Descarga cinética en .dl-file-action */
       function enhanceFileActions() {
@@ -277,7 +254,6 @@
       }
 
       function runAll() {
-        syncBrowserChrome();
         closeLightbox();
         enhanceFileActions();
         enhanceBentoArrows();

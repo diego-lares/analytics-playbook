@@ -208,19 +208,6 @@ textarea {
   color: var(--text-primary);
 }
 
-/* Bloque superior sólido sobre la cabecera al hacer scroll (#FFFFFF claro / #000000 oscuro) */
-.md-header::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 100%;
-  height: max(env(safe-area-inset-top, 0px), 100px);
-  background-color: var(--bg-canvas);
-  z-index: -1;
-  pointer-events: none;
-}
-
 .dl-read-progress {
   position: absolute;
   left: 0;
