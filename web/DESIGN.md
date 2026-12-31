@@ -20,7 +20,7 @@ Solo existe **1 morado propietario por modo**. Prohibido mezclar varios morados 
 | **Borde Sutil (`1 px`)** | `--border-subtle` | `#382E55` | `#CFC9E4` | Contorno de tarjetas, pozos y capturas |
 | **Borde Fuerte (`1 px`)** | `--border-strong` | `#54467E` | `#ACA1D0` | Cierre/output (`05`), `:hover` y `prefers-contrast: more` |
 | **Divisor Hairline (`1 px`)** | `--border-divider` | `#2A2242` | `#DDD8EC` | Cabeceras `H2`, filas de tabla y separadores internos |
-| **Glass Chrome (Solo Navbar)** | `--glass-chrome-bg` | `rgba(14, 11, 24, 0.82)` | `rgba(241, 239, 248, 0.88)` | Exclusivo para `.md-header` con `backdrop-filter: blur(18px) saturate(160%)` |
+| **Glass Chrome (Solo Navbar)** | `--glass-chrome-bg` | `rgba(14, 11, 24, 0.72)` | `rgba(255, 255, 255, 0.78)` | Exclusivo para `.md-header` con `backdrop-filter: blur(18px) saturate(160%)` |
 | **Texto Primario** | `--text-primary` | `#F5F5F7` | `#0F1117` | Titulares, firma `Diego Lares`, encabezados `H2` y KPIs |
 | **Texto Secundario** | `--text-secondary` | `#AFB6CA` | `#404556` | Cuerpo de lectura y descripciones |
 | **Texto Terciario (`Muted`)** | `--text-muted` | `#8E94B0` | `#575C71` | Metadatos, ejes, pies y etiquetas (`AA+`) |
