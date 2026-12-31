@@ -3,7 +3,9 @@ site_description: Casos prácticos reproducibles de análisis de datos (Excel, P
 site_url: https://diego-lares.github.io/analytics-playbook/
 repo_url: https://github.com/diego-lares/analytics-playbook
 repo_name: GitHub
-copyright: Diego Lares • Economía • Datos • Estrategia &nbsp;·&nbsp; <a href="#__consent">Configurar cookies</a>
+copyright: >-
+  Diego Lares • Economía • Datos • Estrategia
+  <span class="dl-footer-cookies"><a href="#__consent">Configurar cookies</a></span>
 
 docs_dir: ..
 site_dir: site
