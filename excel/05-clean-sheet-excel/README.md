@@ -23,7 +23,7 @@ Guía visual de una página que resume el flujo práctico de análisis de datos 
 Esta lámina sintetiza y conecta los casos aplicados de la serie de Excel del playbook:
 
 - **Etapa 1 • Ingesta y *Locale*:** [Corrección de decimales anglosajones en CSV](../02-decimales-in-csv/README.md) • [Consolidación automática de CSV desde carpeta](../03-dataset-en-carpeta/README.md)
-- **Etapa 2 • Reestructuración *wide ↔ long*:** [De formato Wide a Long con Power Query](../01-wide-to-long/README.md)
+- **Etapa 2 • Reestructuración *wide ↔ long* y limpieza:** [De formato Wide a Long con Power Query](../01-wide-to-long/README.md) • [Tablas maestras en Power Query](../../guias/tabla-maestra-power-query/README.md)
 - **Etapa 3 • Cruces y escala del modelo:** [XLOOKUP vs. Power Query Merge vs. Modelo en Estrella + DAX](../04-metodo-de-join/README.md)
 - **Criterio de herramienta:** [SQL vs. Power BI vs. Excel](../../guias/sql-vs-powerbi-vs-excel/README.md)
 

@@ -562,10 +562,15 @@ textarea {
   box-sizing: border-box;
 }
 
-.md-typeset img:not(.img-dark-native):not([src*="Cheat_Sheet"]):not([src*="Cheat%20Sheet"]):not([src*="post_linkedin_sql_powerbi_excel"]) {
+.md-typeset img:not(.img-dark-native):not([src*="Cheat_Sheet"]):not([src*="Cheat%20Sheet"]):not([src*="post_linkedin_sql_powerbi_excel"]):not([src*="tabla_maestra_power_query"]):not([src*="_4x5."]) {
   padding: 8px;
   background-color: var(--bg-well);
   border-radius: 14px;
+}
+
+.md-typeset img[src*="tabla_maestra_power_query"],
+.md-typeset img[src*="_4x5."] {
+  max-width: min(100%, 680px);
 }
 
 .md-typeset img.dl-zoomable {
@@ -1198,7 +1203,7 @@ html.dl-lightbox-open {
 }
 
 .md-typeset .dl-home-body > ul > li::before {
-  content: "GUÍA • CRITERIO";
+  content: "GUÍA";
   padding: 0 8px;
   font-size: 0.64rem;
   letter-spacing: 0.05em;

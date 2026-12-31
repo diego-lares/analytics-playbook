@@ -56,8 +56,8 @@
 
         <div class="dl-hero-actions">
           <a class="dl-cta" href="#excel">{{ cta_arrow_icon() }}<span>Explorar casos de Excel</span></a>
-          <a class="dl-btn dl-btn--secondary" href="{{ 'guias/sql-vs-powerbi-vs-excel/' | url }}">{{ cta_arrow_icon() }}<span>Guía: SQL vs. Power BI vs. Excel</span></a>
-          <span class="dl-sem-pill dl-sem-pill--pos dl-hero-status">5 CASOS • CSV / XLSX</span>
+          <a class="dl-btn dl-btn--secondary" href="#guias">{{ cta_arrow_icon() }}<span>Explorar guías</span></a>
+          <span class="dl-sem-pill dl-sem-pill--pos dl-hero-status">5 CASOS • 2 GUÍAS</span>
         </div>
       </section>
 
@@ -202,7 +202,7 @@
         var alt = imgEl.getAttribute('alt') || '';
         var isDarkNative =
           imgEl.classList.contains('img-dark-native') ||
-          /Cheat[_%20]Sheet|post_linkedin_sql_powerbi_excel/i.test(src);
+          /Cheat[_%20]Sheet|post_linkedin_sql_powerbi_excel|tabla_maestra_power_query|_4x5\./i.test(src);
 
         lbImg.src = src;
         lbImg.alt = alt;

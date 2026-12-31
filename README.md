@@ -17,5 +17,6 @@ Casos prácticos reproducibles de análisis de datos en **Excel**, **Power BI**,
 ## Guías
 
 - [Cómo elegir herramienta de datos: SQL vs. Power BI vs. Excel](guias/sql-vs-powerbi-vs-excel/README.md)<br>Marco práctico para decidir cuándo usar SQL, Power BI o Excel y cómo encadenarlos en un mismo flujo.
+- [Tablas maestras en Power Query: limpia typos sin duplicar reglas](guias/tabla-maestra-power-query/README.md)<br>Patrón transversal para Excel y Power BI: cruce con *Left Outer Join*, control de filas y nulos, y carga limpia con `Enable Load = Off`.
 
 > **Próximas series en preparación:** **Power BI** (modelado en estrella, DAX y cuadros de mando), **SQL** (CTEs, funciones ventana y capas analíticas) y **Python** (automatización con `pandas` y notebooks reproducibles).

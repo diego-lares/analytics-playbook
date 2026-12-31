@@ -6,4 +6,4 @@ Esta sección reunirá casos prácticos reproducibles de **Power BI** aplicados 
 
 ---
 
-Mientras tanto, puedes explorar los [casos prácticos de Excel](../README.md#excel) o leer la guía [Cómo elegir herramienta de datos: SQL vs. Power BI vs. Excel](../guias/sql-vs-powerbi-vs-excel/README.md).
+Mientras tanto, puedes explorar los [casos prácticos de Excel](../README.md#excel) o leer las guías [Cómo elegir herramienta de datos: SQL vs. Power BI vs. Excel](../guias/sql-vs-powerbi-vs-excel/README.md) y [Tablas maestras en Power Query](../guias/tabla-maestra-power-query/README.md).

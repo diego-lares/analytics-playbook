@@ -88,3 +88,4 @@ nav:
       - 05. Excel Workflow Cheat Sheet: excel/05-clean-sheet-excel/README.md
   - Guías:
       - SQL vs. Power BI vs. Excel: guias/sql-vs-powerbi-vs-excel/README.md
+      - Tablas maestras en Power Query: guias/tabla-maestra-power-query/README.md
