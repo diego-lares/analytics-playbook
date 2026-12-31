@@ -1,0 +1,273 @@
+{% extends "base.html" %}
+{% from "partials/cta_icon.html" import cta_arrow_icon %}
+
+{% block fonts %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&display=swap" rel="stylesheet">
+{% endblock %}
+
+{% block site_nav %}
+  {% if nav %}
+    {% if page and page.meta and page.meta.hide %}
+      {% set nav_hidden = "hidden" if "navigation" in page.meta.hide %}
+    {% endif %}
+    <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" {{ nav_hidden }}>
+      <div class="md-sidebar__scrollwrap">
+        <div class="md-sidebar__inner">
+          {% include "partials/nav.html" %}
+        </div>
+      </div>
+    </div>
+  {% endif %}
+  {% if "toc.integrate" not in features %}
+    {% if (page and page.is_homepage) or (page and page.meta and page.meta.hide and "toc" in page.meta.hide) %}
+      {% set toc_hidden = "hidden" %}
+    {% endif %}
+    <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" {{ toc_hidden }}>
+      <div class="md-sidebar__scrollwrap">
+        <div class="md-sidebar__inner">
+          {% include "partials/toc.html" %}
+        </div>
+      </div>
+    </div>
+  {% endif %}
+{% endblock %}
+
+{% block content %}
+  {% if page and page.is_homepage %}
+    <div class="dl-home">
+      <section class="dl-hero" aria-label="Presentación Analytics Playbook">
+        <div class="dl-hero-top">
+          <span class="dl-hero-kicker"><strong class="dl-hero-kicker__accent">ECONOMÍA</strong> • DATOS • ESTRATEGIA</span>
+          <span class="dl-signature">Diego Lares</span>
+        </div>
+
+        <h1 class="dl-hero-title">
+          Conecto economía, datos y tecnología para convertir incertidumbre en
+          <em class="dl-editorial-em">decisiones rentables.</em>
+        </h1>
+
+        <p class="dl-hero-lead">
+          Casos prácticos reproducibles con datasets descargables y criterio aplicable a negocio.
+          Hoy centrados en <strong>Excel y Power Query</strong>
+          <span class="dl-hero-upcoming">(próximamente: Power BI, SQL y Python)</span>.
+        </p>
+
+        <div class="dl-hero-actions">
+          <a class="dl-cta" href="#excel">{{ cta_arrow_icon() }}<span>Explorar casos de Excel</span></a>
+          <a class="dl-btn dl-btn--secondary" href="{{ 'guias/sql-vs-powerbi-vs-excel/' | url }}">{{ cta_arrow_icon() }}<span>Guía: SQL vs. Power BI vs. Excel</span></a>
+          <span class="dl-sem-pill dl-sem-pill--pos dl-hero-status">5 CASOS • CSV / XLSX</span>
+        </div>
+      </section>
+
+      <div class="dl-home-body">
+        {{ super() }}
+      </div>
+    </div>
+  {% else %}
+    <div class="dl-article">
+      {{ super() }}
+    </div>
+  {% endif %}
+{% endblock %}
+
+{% block scripts %}
+  {{ super() }}
+  <script>
+    (function () {
+      var DOWN_SVG = '<svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" width="11" height="11" class="dl-file-svg"><path d="M6 1.5v7.5m0 0L2.75 5.75M6 9l3.25-3.25" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+      var DIAG_SVG = '<svg viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" width="9" height="9" class="dl-file-svg"><path d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z" fill="currentColor"/></svg>';
+      var RIGHT_SVG = '<svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" width="11" height="11" class="dl-bento-svg"><path d="M2 6h8m0 0L6.75 2.75M10 6L6.75 9.25" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+      /* 1. Descarga cinética en .dl-file-action */
+      function enhanceFileActions() {
+        document.querySelectorAll('.dl-file-action').forEach(function (el) {
+          if (el.dataset.dlKinetic === '1') return;
+          var raw = (el.textContent || '').trim();
+          var isDown = raw.indexOf('\u2193') !== -1;
+          var isDiag = raw.indexOf('\u2197') !== -1;
+          if (!isDown && !isDiag) return;
+
+          var label = raw.replace(/[\u2193\u2197]/g, '').trim();
+          var dir = isDown ? 'down' : 'diag';
+          var iconSvg = isDown ? DOWN_SVG : DIAG_SVG;
+          var copySvg = iconSvg.replace('class="dl-file-svg"', 'class="dl-file-svg dl-file-svg--copy"');
+
+          el.dataset.dlKinetic = '1';
+          el.innerHTML =
+            '<span class="dl-file-action__label">' + label + '</span>' +
+            '<span class="dl-file-circle dl-file-circle--' + dir + '" aria-hidden="true">' +
+              iconSvg + copySvg +
+            '</span>';
+        });
+      }
+
+      /* 2. Micro-relevo cinético en flechas de tarjetas Bento de portada */
+      function enhanceBentoArrows() {
+        var copyRight = RIGHT_SVG.replace('class="dl-bento-svg"', 'class="dl-bento-svg dl-bento-svg--copy"');
+        var circleHtml = '<span class="dl-bento-arrow" aria-hidden="true">' + RIGHT_SVG + copyRight + '</span>';
+
+        document.querySelectorAll('.dl-home-body > ol > li, .dl-home-body > ul > li').forEach(function (li) {
+          if (li.classList.contains('has-dl-arrow')) return;
+          li.classList.add('has-dl-arrow');
+          li.insertAdjacentHTML('beforeend', circleHtml);
+        });
+      }
+
+      /* 3. Línea de progreso de lectura (2 px) bajo cabecera glass en artículos */
+      var progressRoot = null;
+      var progressBar = null;
+      var progressRaf = 0;
+
+      function ensureProgressBar() {
+        if (progressRoot && document.body.contains(progressRoot)) return;
+        var header = document.querySelector('.md-header');
+        if (!header) return;
+        progressRoot = document.createElement('div');
+        progressRoot.className = 'dl-read-progress';
+        progressRoot.setAttribute('aria-hidden', 'true');
+        progressBar = document.createElement('span');
+        progressBar.className = 'dl-read-progress__bar';
+        progressRoot.appendChild(progressBar);
+        header.appendChild(progressRoot);
+      }
+
+      function updateReadProgress() {
+        progressRaf = 0;
+        if (!progressRoot || !progressBar) return;
+        var article = document.querySelector('.dl-article');
+        var maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        if (!article || maxScroll < 120) {
+          progressRoot.classList.remove('is-visible');
+          progressBar.style.transform = 'scaleX(0)';
+          return;
+        }
+        progressRoot.classList.add('is-visible');
+        var pct = Math.max(0, Math.min(1, window.scrollY / maxScroll));
+        progressBar.style.transform = 'scaleX(' + pct.toFixed(4) + ')';
+      }
+
+      function onScrollOrResize() {
+        if (!progressRaf) {
+          progressRaf = window.requestAnimationFrame(updateReadProgress);
+        }
+      }
+
+      window.addEventListener('scroll', onScrollOrResize, { passive: true });
+      window.addEventListener('resize', onScrollOrResize, { passive: true });
+
+      /* 4. Lightbox suave en capturas de casos (.dl-article img) */
+      var lightbox = null;
+      var lbImg = null;
+      var lbCaption = null;
+      var lbCloseBtn = null;
+      var lbLastFocus = null;
+
+      function ensureLightbox() {
+        if (lightbox && document.body.contains(lightbox)) return;
+        lightbox = document.createElement('div');
+        lightbox.className = 'dl-lightbox';
+        lightbox.setAttribute('role', 'dialog');
+        lightbox.setAttribute('aria-modal', 'true');
+        lightbox.setAttribute('aria-label', 'Vista ampliada de captura');
+        lightbox.hidden = true;
+        lightbox.innerHTML =
+          '<button type="button" class="dl-lightbox__close" aria-label="Cerrar imagen ampliada">' +
+            '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>' +
+          '</button>' +
+          '<figure class="dl-lightbox__figure">' +
+            '<img class="dl-lightbox__img" alt="" />' +
+            '<figcaption class="dl-lightbox__caption"></figcaption>' +
+          '</figure>';
+        document.body.appendChild(lightbox);
+
+        lbImg = lightbox.querySelector('.dl-lightbox__img');
+        lbCaption = lightbox.querySelector('.dl-lightbox__caption');
+        lbCloseBtn = lightbox.querySelector('.dl-lightbox__close');
+
+        lbCloseBtn.addEventListener('click', closeLightbox);
+        lightbox.addEventListener('click', function (e) {
+          if (e.target === lightbox || e.target === lbImg) closeLightbox();
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && lightbox && !lightbox.hidden) closeLightbox();
+        });
+      }
+
+      function openLightbox(imgEl) {
+        ensureLightbox();
+        lbLastFocus = imgEl;
+        var src = imgEl.currentSrc || imgEl.src;
+        var alt = imgEl.getAttribute('alt') || '';
+        var isDarkNative =
+          imgEl.classList.contains('img-dark-native') ||
+          /Cheat[_%20]Sheet|post_linkedin_sql_powerbi_excel/i.test(src);
+
+        lbImg.src = src;
+        lbImg.alt = alt;
+        lbImg.classList.toggle('is-dark-native', isDarkNative);
+        lbCaption.textContent = alt;
+        lbCaption.hidden = !alt;
+
+        lightbox.hidden = false;
+        document.documentElement.classList.add('dl-lightbox-open');
+        window.requestAnimationFrame(function () {
+          lightbox.classList.add('is-open');
+          lbCloseBtn.focus();
+        });
+      }
+
+      function closeLightbox() {
+        if (!lightbox || lightbox.hidden) return;
+        lightbox.classList.remove('is-open');
+        document.documentElement.classList.remove('dl-lightbox-open');
+        window.setTimeout(function () {
+          if (!lightbox.classList.contains('is-open')) {
+            lightbox.hidden = true;
+            lbImg.removeAttribute('src');
+          }
+        }, 200);
+        if (lbLastFocus && typeof lbLastFocus.focus === 'function') {
+          lbLastFocus.focus();
+        }
+        lbLastFocus = null;
+      }
+
+      function enhanceArticleImages() {
+        document.querySelectorAll('.dl-article img').forEach(function (img) {
+          if (img.dataset.dlZoom === '1' || img.closest('a')) return;
+          img.dataset.dlZoom = '1';
+          img.classList.add('dl-zoomable');
+          img.setAttribute('tabindex', '0');
+          img.setAttribute('role', 'button');
+          var alt = img.getAttribute('alt') || 'captura';
+          img.setAttribute('aria-label', 'Ampliar imagen: ' + alt);
+          img.addEventListener('click', function () { openLightbox(img); });
+          img.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              openLightbox(img);
+            }
+          });
+        });
+      }
+
+      function runAll() {
+        closeLightbox();
+        enhanceFileActions();
+        enhanceBentoArrows();
+        ensureProgressBar();
+        updateReadProgress();
+        enhanceArticleImages();
+      }
+
+      if (window.document$ && typeof window.document$.subscribe === 'function') {
+        window.document$.subscribe(runAll);
+      } else {
+        document.addEventListener('DOMContentLoaded', runAll);
+      }
+      runAll();
+    })();
+  </script>
+{% endblock %}

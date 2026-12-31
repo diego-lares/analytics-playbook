@@ -1,0 +1,88 @@
+site_name: Analytics Playbook
+site_description: Casos prácticos reproducibles de análisis de datos (Excel, Power BI, SQL y Python).
+site_url: https://diego-lares.github.io/analytics-playbook/
+repo_url: https://github.com/diego-lares/analytics-playbook
+repo_name: GitHub
+copyright: Diego Lares • Economía • Datos • Estrategia &nbsp;·&nbsp; <a href="#__consent">Configurar cookies</a>
+
+docs_dir: ..
+site_dir: site
+exclude_docs: |
+  .github/
+  web/
+  site/
+  .gitignore
+  LICENSE
+  power-bi/
+  sql/
+  python/
+  excel/03-dataset-en-carpeta/data/ventas_2025/
+  excel/04-metodo-de-join/data/
+
+plugins:
+  - search:
+      lang: es
+  - same-dir
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: es
+  font: false
+  icon:
+    repo: fontawesome/brands/github
+  palette:
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Cambiar a modo claro (Velo Amatista)
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Cambiar a modo oscuro (Obsidiana Violácea)
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.footer
+    - content.code.copy
+
+extra_css:
+  - assets/stylesheets/diego_v2.css
+
+extra:
+  linkedin_url: https://www.linkedin.com/in/diego-lares/
+  analytics:
+    provider: google
+    property: G-5JQ8HFL2L8
+  consent:
+    title: Cookies
+    description: >-
+      Utilizo Google Analytics 4 de forma anónima para entender qué casos y descargas resultan más útiles y mejorar el contenido.
+      No se carga ningún seguimiento ni cookie analítica hasta que aceptes.
+    cookies:
+      analytics:
+        name: Google Analytics 4
+        checked: true
+      github: false
+    actions:
+      - accept
+      - reject
+      - manage
+
+markdown_extensions:
+  - pymdownx.magiclink
+
+nav:
+  - Inicio: README.md
+  - Excel:
+      - 01. Wide a Long (Power Query): excel/01-wide-to-long/README.md
+      - 02. Decimales anglosajones en CSV: excel/02-decimales-in-csv/README.md
+      - 03. Consolidación de CSV desde carpeta: excel/03-dataset-en-carpeta/README.md
+      - 04. XLOOKUP vs. Merge vs. Modelo en Estrella: excel/04-metodo-de-join/README.md
+      - 05. Excel Workflow Cheat Sheet: excel/05-clean-sheet-excel/README.md
+  - Guías:
+      - SQL vs. Power BI vs. Excel: guias/sql-vs-powerbi-vs-excel/README.md

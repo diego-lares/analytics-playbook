@@ -1,0 +1,61 @@
+﻿material_id,descripcion_material,categoria,proveedor_adjudicado_id,precio_unico_grupo,unidad_medida,precio_referencia_sin_contrato,estado_licitacion
+MAT-ES-001,"Guantes de nitrilo sin polvo, caja 100 uds",Fungibles,PROV-ES-006,6.65,Caja,6.8,Adjudicado
+MAT-ES-002,"Mascarilla quirúrgica tipo IIR, caja 50 uds",EPI,PROV-ES-007,3.05,Caja,3.2,Adjudicado
+MAT-ES-003,Bata quirúrgica estéril desechable,Material quirúrgico,PROV-ES-008,4.71,Unidad,4.9,Adjudicado
+MAT-ES-004,"Sutura reabsorbible 2/0, caja",Material quirúrgico,PROV-ES-009,28.46,Caja,28.5,Adjudicado
+MAT-ES-005,Jeringa 10 ml Luer Lock,Fungibles,PROV-ES-010,0.12,Unidad,0.12,Adjudicado
+MAT-ES-006,Aguja hipodérmica 21G,Fungibles,PROV-ES-011,0.04,Unidad,0.04,Adjudicado
+MAT-ES-007,Catéter intravenoso 20G,Fungibles,PROV-ES-012,0.8,Unidad,0.82,Adjudicado
+MAT-ES-008,Equipo de perfusión estándar,Fungibles,PROV-ES-013,0.75,Unidad,0.74,Adjudicado
+MAT-ES-009,"Suero fisiológico 0,9% 500 ml",Farmacia,PROV-ES-014,0.5,Unidad,0.48,Adjudicado
+MAT-ES-010,"Gasas estériles 10x10, paquete",Fungibles,PROV-ES-015,1.78,Pack,1.85,Adjudicado
+MAT-ES-011,Campo quirúrgico estéril,Material quirúrgico,PROV-ES-016,2.7,Unidad,2.6,Adjudicado
+MAT-ES-012,Hoja de bisturí desechable nº 23,Material quirúrgico,PROV-ES-017,9.21,Caja,8.9,Adjudicado
+MAT-ES-013,Tubo de extracción EDTA,Laboratorio,PROV-ES-018,0.11,Unidad,0.11,Adjudicado
+MAT-ES-014,Tubo de extracción suero,Laboratorio,PROV-ES-019,0.09,Unidad,0.1,Adjudicado
+MAT-ES-015,Reactivo bioquímica multianalito,Laboratorio,PROV-ES-002,89.18,Pack,86.0,Adjudicado
+MAT-ES-016,Test rápido antígeno respiratorio,Laboratorio,PROV-ES-020,39.69,Caja,39.0,Adjudicado
+MAT-ES-017,Kit PCR panel respiratorio,Laboratorio,PROV-ES-004,120.64,Caja,118.0,Adjudicado
+MAT-ES-018,Solución desinfectante de superficies 5 L,Limpieza y desinfección,PROV-ES-021,3.91,Litro,3.8,Adjudicado
+MAT-ES-019,Gel hidroalcohólico 500 ml,Limpieza y desinfección,PROV-ES-022,2.02,Unidad,1.95,Adjudicado
+MAT-ES-020,Detergente enzimático instrumental 5 L,Limpieza y desinfección,PROV-ES-006,8.0,Litro,8.4,Adjudicado
+MAT-ES-021,Filtro antibacteriano respirador,Fungibles,PROV-ES-007,2.63,Unidad,2.75,Adjudicado
+MAT-ES-022,Circuito respiratorio adulto,Fungibles,PROV-ES-008,5.65,Unidad,5.9,Adjudicado
+MAT-ES-023,Sensor pulsioximetría reutilizable,Equipamiento médico,PROV-ES-009,70.88,Unidad,74.0,Adjudicado
+MAT-ES-024,"Electrodo ECG desechable, paquete",Fungibles,PROV-ES-010,7.48,Pack,7.6,Adjudicado
+MAT-ES-025,Sonda vesical Foley 2 vías,Fungibles,PROV-ES-011,1.71,Unidad,1.65,Adjudicado
+MAT-ES-026,Bolsa de orina 2 L,Fungibles,PROV-ES-012,0.58,Unidad,0.58,Adjudicado
+MAT-ES-027,Apósito estéril adhesivo,Fungibles,PROV-ES-013,0.44,Unidad,0.42,Adjudicado
+MAT-ES-028,Venda crepé 10 cm,Fungibles,PROV-ES-014,0.65,Unidad,0.68,Adjudicado
+MAT-ES-029,Implante de fijación ortopédica,Implantes y prótesis,PROV-ES-015,610.27,Unidad,620.0,Adjudicado
+MAT-ES-030,Prótesis total de rodilla estándar,Implantes y prótesis,PROV-ES-001,1916.38,Unidad,1850.0,Adjudicado
+MAT-ES-031,Lente intraocular acrílica,Implantes y prótesis,PROV-ES-016,109.02,Unidad,115.0,Adjudicado
+MAT-ES-032,Malla quirúrgica de polipropileno,Implantes y prótesis,PROV-ES-017,92.05,Unidad,92.0,Adjudicado
+MAT-ES-033,Marcapasos bicameral,Implantes y prótesis,PROV-ES-004,2490.09,Unidad,2450.0,Adjudicado
+MAT-ES-034,Desfibrilador externo automatizado,Equipamiento médico,PROV-ES-005,1375.2,Unidad,1380.0,Adjudicado
+MAT-ES-035,Monitor multiparamétrico,Equipamiento médico,PROV-ES-005,4362.62,Unidad,4200.0,Adjudicado
+MAT-ES-036,Bomba de infusión volumétrica,Equipamiento médico,PROV-ES-003,1788.27,Unidad,1850.0,Adjudicado
+MAT-ES-037,Ecógrafo portátil,Equipamiento médico,PROV-ES-001,9102.15,Unidad,8900.0,Adjudicado
+MAT-ES-038,Electrobisturí quirúrgico,Equipamiento médico,PROV-ES-003,5638.57,Unidad,5600.0,Adjudicado
+MAT-ES-039,Camilla de exploración hidráulica,Mobiliario clínico,PROV-ES-002,925.96,Unidad,980.0,Adjudicado
+MAT-ES-040,Silla de ruedas estándar,Mobiliario clínico,PROV-ES-018,160.63,Unidad,165.0,Adjudicado
+MAT-ES-041,Colchón antiescaras,Mobiliario clínico,PROV-ES-001,237.32,Unidad,245.0,Adjudicado
+MAT-ES-042,Batería para equipo electromédico,Mantenimiento,PROV-ES-020,91.43,Unidad,89.0,Adjudicado
+MAT-ES-043,Lámpara LED para quirófano,Equipamiento médico,PROV-ES-002,7227.07,Unidad,7600.0,Adjudicado
+MAT-ES-044,Filtro HEPA climatización,Mantenimiento,PROV-ES-021,51.68,Unidad,52.0,Adjudicado
+MAT-ES-045,Repuesto bomba vacío hospitalaria,Mantenimiento,PROV-ES-001,318.35,Unidad,310.0,Adjudicado
+MAT-ES-046,Tóner impresora áreas clínicas,Informática y oficina,PROV-ES-022,68.63,Unidad,68.0,Adjudicado
+MAT-ES-047,Papel térmico ECG,Informática y oficina,PROV-ES-006,19.1,Pack,18.5,Adjudicado
+MAT-ES-048,Etiqueta identificativa paciente,Informática y oficina,PROV-ES-007,6.21,Rollo,6.2,Adjudicado
+MAT-ES-049,Detergente lavadora industrial,Hostelería,,,Litro,2.2,No licitado
+MAT-ES-050,Rollo papel camilla,Hostelería,,,Rollo,3.4,No licitado
+MAT-ES-051,Bandeja alimentación reutilizable,Hostelería,,,Unidad,8.9,No licitado
+MAT-ES-052,Bolsa residuos biosanitarios 60 L,Limpieza y desinfección,,,Pack,4.2,No licitado
+MAT-ES-053,Contenedor punzantes 5 L,Limpieza y desinfección,,,Unidad,2.7,No licitado
+MAT-ES-054,Kit curas ambulatorias,Material quirúrgico,,,Pack,5.8,No licitado
+MAT-ES-055,Anestésico local lidocaína 2%,Farmacia,,,Unidad,1.25,No licitado
+MAT-ES-056,Antiséptico povidona yodada 10%,Farmacia,,,Litro,6.9,No licitado
+MAT-ES-057,Antibiótico hospitalario vial,Farmacia,,,Unidad,7.8,No licitado
+MAT-ES-058,Heparina bajo peso molecular,Farmacia,,,Unidad,4.6,No licitado
+MAT-ES-059,Kit de toma de muestras,Laboratorio,,,Pack,3.9,No licitado
+MAT-ES-060,Cartucho reactivo gasometría,Laboratorio,,,Caja,142.0,No licitado
