@@ -10,7 +10,9 @@ copyright: >-
 docs_dir: ..
 site_dir: site
 exclude_docs: |
+  .agents/
   .github/
+  AGENTS.md
   web/
   site/
   .gitignore
